@@ -6,20 +6,20 @@
 // tree, read text, and verify that the values of widget properties are correct.
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutter/material.dart' as flutter;
+import 'package:material_ui/material_ui.dart' as flutter;
 
 import 'package:sharely/main.dart';
-import 'package:sharely/screens/admin/admin_screens.dart';
-import 'package:sharely/screens/explore/explore_screen.dart';
-import 'package:sharely/screens/explore/search_users_screen.dart';
-import 'package:sharely/screens/main_navigation.dart';
-import 'package:sharely/screens/messages/messages_screen.dart';
-import 'package:sharely/screens/notifications/notifications_screen.dart';
-import 'package:sharely/screens/notifications/requests_screen.dart';
-import 'package:sharely/screens/posts/create_post_screen.dart';
-import 'package:sharely/screens/posts/post_detail_screen.dart';
-import 'package:sharely/screens/profile/followers_screen.dart';
-import 'package:sharely/screens/reels/reels_screen.dart';
+import 'package:sharely/features/admin/admin_screens.dart';
+import 'package:sharely/features/explore/explore_screen.dart';
+import 'package:sharely/features/explore/search_users_screen.dart';
+import 'package:sharely/features/navigation/main_navigation.dart';
+import 'package:sharely/features/messages/messages_screen.dart';
+import 'package:sharely/features/notifications/notifications_screen.dart';
+import 'package:sharely/features/notifications/requests_screen.dart';
+import 'package:sharely/features/posts/create_post_screen.dart';
+import 'package:sharely/features/posts/post_detail_screen.dart';
+import 'package:sharely/features/profile/followers_screen.dart';
+import 'package:sharely/features/reels/reels_screen.dart';
 
 void main() {
   testWidgets('Login screen smoke test', (WidgetTester tester) async {
