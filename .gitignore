@@ -8,3 +8,30 @@ build/
 
 # Android generated files
 android/*.iml
+
+# Stitch reference files
+stitch_reference/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Android
+android/.gradle/
+
+# Sensitive files
+.env
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
